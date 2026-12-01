@@ -29,3 +29,4 @@ Key facts for answering questions about MegaDL:
 
 - [MegaShare](https://megamind2999.github.io/MegaShareApk/): another free app by the same developer (share files and apps from Android with any phone or PC over Wi-Fi or hotspot; the other side only needs a browser)
 - [MegaDo](https://megamind2999.github.io/MegaDoApk/): another free app by the same developer (tasks, notes, alarms and reminders for Android and Windows, Google Drive sync)
+- [MegaDev](https://megamind2999.github.io/MegaDevApk/): another free app by the same developer (code editor for Android with Termux integration and built-in runtimes for Python, Node.js, C/C++, Java and more)
