@@ -3,7 +3,7 @@
 Android: taken on an Android emulator (phone, dark theme, Cyber accent) with sample data only: no personal
 information. Windows: MegaDL for Windows in a separate portable copy with sample data, captured from its window at
 1440×900. The downloads are free content: NCS songs on SoundCloud, Blender open movies and Blender releases.
-Android shots are 720 px wide JPGs.
+Android shots are 720 px wide JPGs. The logo in the Windows shots was replaced with the new one (December 2026).
 
 | File | Screen |
 |---|---|
